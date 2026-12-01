@@ -1,0 +1,13 @@
+{
+  "source_dataset_rows": 9551,
+  "source_dataset_columns": 21,
+  "missing_cuisines": 9,
+  "rows_used": 9542,
+  "unique_cities": 141,
+  "approach": "TF-IDF cuisine cosine similarity plus price-range closeness",
+  "weights": {
+    "cuisine_similarity": 0.8,
+    "price_range_closeness": 0.2
+  },
+  "evaluation": "Sample preference demonstrations; no interaction ground truth in supplied dataset."
+}
