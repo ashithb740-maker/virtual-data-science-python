@@ -1,0 +1,36 @@
+{
+  "dataset_rows_used": 9551,
+  "original_columns": 21,
+  "training_rows": 7640,
+  "testing_rows": 1911,
+  "target": "Aggregate rating",
+  "features_used": [
+    "Country Code",
+    "City",
+    "Locality",
+    "Longitude",
+    "Latitude",
+    "Cuisines",
+    "Average Cost for two",
+    "Currency",
+    "Has Table booking",
+    "Has Online delivery",
+    "Is delivering now",
+    "Switch to order menu",
+    "Price range",
+    "Votes"
+  ],
+  "features_excluded_to_prevent_leakage": [
+    "Rating color",
+    "Rating text"
+  ],
+  "best_model_by_mae": "Random Forest",
+  "best_model_metrics": {
+    "MAE": 0.1929962526210136,
+    "MSE": 0.08914945236194335,
+    "RMSE": 0.2985790554642829,
+    "R2": 0.9608325204366327
+  },
+  "random_state": 42,
+  "test_size": 0.2
+}
