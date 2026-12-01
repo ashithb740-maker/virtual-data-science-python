@@ -1,0 +1,51 @@
+{
+  "dataset_rows": 9551,
+  "dataset_columns": 21,
+  "unique_cities": 141,
+  "valid_coordinate_records": 9054,
+  "invalid_or_missing_coordinate_records": 497,
+  "overall_mean_rating": 2.666,
+  "missing_cuisine_records": 9,
+  "top_10_cities": [
+    [
+      "New Delhi",
+      5473
+    ],
+    [
+      "Gurgaon",
+      1118
+    ],
+    [
+      "Noida",
+      1080
+    ],
+    [
+      "Faridabad",
+      251
+    ],
+    [
+      "Ghaziabad",
+      25
+    ],
+    [
+      "Bhubaneshwar",
+      21
+    ],
+    [
+      "Lucknow",
+      21
+    ],
+    [
+      "Ahmedabad",
+      21
+    ],
+    [
+      "Amritsar",
+      21
+    ],
+    [
+      "Guwahati",
+      21
+    ]
+  ]
+}
