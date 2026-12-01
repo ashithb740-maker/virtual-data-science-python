@@ -1,0 +1,6 @@
+User preference,Recommendation score,Restaurant ID,Restaurant Name,City,Locality,Cuisines,Price range,Aggregate rating,Votes
+Japanese; price 3; Makati City,1.0000,6304287,Izakaya Kikufuji,Makati City,"Little Tokyo, Legaspi Village, Makati City",Japanese,3,4.5,591
+Japanese; price 3; Makati City,0.6508,6317637,Le Petit Souffle,Makati City,"Century City Mall, Poblacion, Makati City","French, Japanese, Desserts",3,4.8,314
+Italian; Pizza; price 2; New Delhi,1.0000,7246,Amici Gourmet Pizza,New Delhi,"Ambience Mall, Vasant Kunj","Pizza, Italian",2,3.1,230
+Italian; Pizza; price 2; New Delhi,1.0000,310463,Sbarro,New Delhi,Connaught Place,"Pizza, Italian",2,3.5,1311
+Italian; Pizza; price 2; New Delhi,1.0000,312385,Play Pizza,New Delhi,Laxmi Nagar,"Italian, Pizza",2,3.8,270
